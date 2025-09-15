@@ -1,0 +1,12 @@
+# Dependencies
+/node_modules
+
+# Environment variables
+.env
+
+# Uploads folder
+/public/uploads
+
+# Log files
+npm-debug.log
+*.log
